@@ -42,6 +42,22 @@ For the CoreBoard we will not do any component testing.  In the future, we may d
   * prepare all the SD Cards. It is suggested that you burn at least 10 SD cards with the test firmware.  
   ![](assets/RP200-Assembly-and-Factory-Test-a729145d.png)
 ## Phase 2. Assembled Stack test
+In the phase 2 system test, the following components are automatically tested by the SD card test system.  
+
+* The button
+* The emmc
+* The eeprom
+* The RS485 Ports
+* USB Port Functionality
+* the Ethernet Port
+* the serial connection to the radio boards
+
+Moroever, the following this phase has visual inspection of the leds (TX, RX, TX, RX, and cloud) (edited)
+
+IF the test passes, then the following will happen
+- The EMMC receives the final image **WHEN** all the tests past
+- The EEPROM receives its cloud keys from the network **WHEN** all the tests past
+
 ### 1. Setup step
 1. Prepare BaseBoard
   * Plug in two radios (yes 2, this is just for test)
